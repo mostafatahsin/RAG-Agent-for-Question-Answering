@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environment
+venv/
+.env/
+*.env
+keys.env
+
+# Jupyter
+.ipynb_checkpoints/
+jupyter.log
+
+# Models or large data files
+models/
+*.h5
+*.pt
+*.pkl
+*.ckpt
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Environment and cache
+*.sqlite3
+.cache/
+.tmp/
